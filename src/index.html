@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>VELOCITY — Industrial Summer</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <header>
+        <strong><i></i>VELOCITY</strong><small>INDUSTRIAL SUMMER</small>
+      </header>
+      <aside>
+        <b id="fps">—</b> FPS
+        <div id="timer">00:00.000</div>
+        <div id="mode"></div>
+      </aside>
+      <div id="cross"></div>
+      <div id="stats">
+        SYNC <b id="sync">0%</b><br />LAST JUMP <b id="last">0</b><br />MAX SPEED <b id="peak">0</b>
+      </div>
+      <div id="speed">
+        <b id="velocity">0</b> <span>units/s</span>
+        <div id="meter"></div>
+      </div>
+      <div id="keys"><kbd>W</kbd><br /><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>
+      <div id="notice"></div>
+    </div>
+    <div id="start"><b>ЛКМ</b> Начать игру <em></em><b>Q</b> Строительство <em></em><b>ESC</b> Настройки</div>
+    <section id="panel" hidden>
+      <div class="title">VELOCITY <span>/ INDUSTRIAL SUMMER</span><button id="close">×</button></div>
+      <nav>
+        <button data-tab="options">Настройки</button><button data-tab="build">Строительство</button
+        ><button data-tab="routes">Маршруты</button>
+      </nav>
+      <article id="options">
+        <div id="sliders"></div>
+        <button id="reset">Стандартные параметры</button>
+        <p>
+          WASD — движение · Пробел / колесо — прыжок · Ctrl — присесть / слайд · Shift — шаг · V — полёт · F —
+          нож · H — HUD · Tab — статистика · Q — редактор · E — переход / выбор постройки · C / R — сохранить
+          точку / вернуться · T — старт / стоп таймера
+        </p>
+      </article>
+      <article id="build" hidden></article>
+      <article id="routes" hidden>
+        <p>Переместиться и установить контрольную точку</p>
+        <div id="spots"></div>
+        <p>
+          На полосатых площадках с табличкой нажмите E для перехода. Для подъёма по лестнице удерживайте W.
+        </p>
+      </article>
+      <footer><button id="resume">Вернуться в игру</button></footer>
+    </section>
+    <section id="score" hidden></section>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
